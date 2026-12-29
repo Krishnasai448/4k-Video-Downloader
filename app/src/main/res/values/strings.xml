@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">LinkLoad</string>
+    <string name="app_tagline">Paste. Choose Quality. Download.</string>
+    <string name="notification_channel_downloads">Active Downloads</string>
+    <string name="notification_channel_downloads_desc">Progress notifications for authorized direct media downloads</string>
+    <string name="notification_channel_completed">Completed Downloads</string>
+    <string name="notification_channel_completed_desc">Alerts when downloads finish or fail</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_analyse">Analyse Link</string>
+    <string name="action_download">Download</string>
+    <string name="action_open_original">Open Original</string>
+    <string name="action_share_link">Share Link</string>
+    <string name="action_import_media">Import Owned Media</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Settings</string>
+    <string name="url_input_hint">Paste Instagram, Facebook, X, YouTube or direct media URL…</string>
+    <string name="msg_instagram_platform">This is an Instagram link. Open the original post or import media you own or have permission to download.</string>
+    <string name="msg_facebook_platform">This is a Facebook link. Open the original post or import media you own via Facebook\'s official download tool.</string>
+    <string name="msg_x_platform">This is an X (Twitter) link. Open the original post or import media from your own X archive.</string>
+    <string name="msg_youtube_platform">YouTube restricts third-party video downloads. Open YouTube or use its official download process for your own uploaded videos.</string>
+    <string name="msg_direct_checking">Media detected. Checking available file information…</string>
+    <string name="msg_authorized_source">Authorized media source detected. Original quality is available.</string>
+    <string name="msg_restricted_source">This source does not provide an authorized download method.</string>
+    <string name="msg_empty_downloads_title">No downloads yet</string>
+    <string name="msg_empty_downloads_desc">Paste a direct media URL or import your own files to see them here.</string>
+</resources>

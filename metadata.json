@@ -1,0 +1,6 @@
+{
+  "name": "LinkLoad",
+  "description": "Paste. Choose Quality. Download. Fast, privacy-first media-link assistant and authorized direct media downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
